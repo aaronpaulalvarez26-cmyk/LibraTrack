@@ -1,0 +1,33 @@
+PASS DA-01 new array is empty
+PASS DA-02 elements kept past capacities 5 and 10
+PASS DA-03 get first, middle, last
+PASS DA-04 invalid indexes rejected
+PASS DA-05 set changes only its target
+PASS DA-06 remove beginning, middle, end
+PASS LL-01 empty list is safe
+PASS LL-02 append and traversal order
+PASS LL-03 find hit and miss
+PASS LL-04 replace keeps position
+PASS LL-05 remove head and tail
+PASS LL-06 count matches
+PASS Q-01 empty queue is safe
+PASS Q-02 enqueue into empty queue; peek keeps item
+PASS Q-03 one item to empty
+PASS Q-04 rear works after emptying; order kept
+PASS Q-05 FIFO removal and size
+PASS Q-06 anyMatch does not modify
+PASS LN-01 return with no loan rejected
+PASS LN-02 borrow opens one active loan
+PASS LN-03 due date is +7 calendar days across a year end
+PASS LN-04 second active loan rejected
+PASS LN-05 return closes the loan
+PASS LN-06 history and return date kept
+PASS LN-07 other loan unaffected
+PASS LN-08 double return rejected
+PASS LN-09 repeat cycles leave only newest loan active
+PASS MS-01 sorts titles case-insensitively and preserves equal-title order
+PASS MS-02 empty catalog is safe
+PASS MS-03 single-book catalog remains unchanged
+PASS MS-04 already sorted input remains correctly ordered
+
+31 passed, 0 failed
